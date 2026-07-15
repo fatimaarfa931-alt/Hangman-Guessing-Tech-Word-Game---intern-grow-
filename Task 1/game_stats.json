@@ -1,0 +1,20 @@
+{
+  "total_games": 1,
+  "wins": 1,
+  "losses": 0,
+  "total_time": 246.76251673698425,
+  "by_difficulty": {
+    "easy": {
+      "games": 0,
+      "wins": 0
+    },
+    "medium": {
+      "games": 0,
+      "wins": 0
+    },
+    "hard": {
+      "games": 1,
+      "wins": 1
+    }
+  }
+}
